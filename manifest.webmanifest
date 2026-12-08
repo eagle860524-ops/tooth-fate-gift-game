@@ -1,0 +1,15 @@
+{
+  "name": "牙齒怪的命運禮物局",
+  "short_name": "命運禮物局",
+  "description": "擲骰子並抽取命運紙條的交換禮物遊戲",
+  "lang": "zh-Hant",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#192648",
+  "theme_color": "#18264d",
+  "icons": [
+    { "src": "./assets/tooth-mascot.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

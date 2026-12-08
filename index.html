@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#18264d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="命運禮物局">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./assets/tooth-mascot.png">
+<title>牙齒怪的命運禮物局</title>
+<style>
+:root{--navy:#18264d;--red:#cf3839;--gold:#f6c85f;--cream:#fff4d9;--ink:#302d3b;--green:#326b52}*{box-sizing:border-box}body{margin:0;min-height:100vh;color:var(--ink);font-family:system-ui,"Noto Sans TC",sans-serif;background:radial-gradient(ellipse at 50% 0,#55478c,#192648 60%,#10172d)}button,input{font:inherit}button{border:0;cursor:pointer}.wrap{max-width:760px;margin:auto;padding:16px 14px 42px}.brand{display:flex;align-items:center;gap:9px;color:var(--cream);font-weight:900;margin:0 0 14px}.brand img{width:52px;height:58px;object-fit:contain;filter:drop-shadow(0 3px 4px #0007)}.panel{background:repeating-linear-gradient(0deg,#fff5dd 0,#fff5dd 14px,#f7e9ca 15px,#fff5dd 25px);border:3px solid #a85d38;border-radius:22px;padding:20px;margin:0 0 14px;box-shadow:0 7px 0 #602f24,0 16px 30px #080d2366}.hero{position:relative;overflow:hidden;color:white;background:linear-gradient(120deg,#8c3035,#562b43 48%,#203e68);border-color:#e3b45a;min-height:175px}.hero h1{position:relative;z-index:1;max-width:68%;margin:0 0 8px;font-size:clamp(25px,6vw,38px);line-height:1.2;color:#fff3d0;text-shadow:0 3px #56271f}.hero p{position:relative;z-index:1;max-width:66%;margin:0;line-height:1.65;color:#ffefd2;font-size:14px}.hero img{position:absolute;width:clamp(125px,28vw,205px);height:clamp(125px,28vw,205px);object-fit:contain;right:2%;bottom:-14px;filter:drop-shadow(0 5px 5px #1118)}.title{font-size:19px;color:#245642;margin:0 0 14px}.help{font-size:13px;line-height:1.7;color:#625b55}.inputrow{display:flex;gap:8px}input{min-width:0;flex:1;border:1px solid #d2b77e;border-radius:13px;padding:12px;background:#fffdf6}.btn{min-height:46px;padding:11px 16px;border-radius:13px;font-weight:900}.primary{background:linear-gradient(#ed5747,#c92f37);color:white;box-shadow:0 4px 0 #81272e}.gold{background:linear-gradient(#ffe58c,#e9ad36);color:#543616;box-shadow:0 4px 0 #9b602a}.green{background:linear-gradient(#438667,#28604d);color:#fff8e4;box-shadow:0 4px 0 #174439}.soft{background:#e5eedc;color:#285742;border:1px solid #9dbc96}.row{display:flex;gap:9px;flex-wrap:wrap}.row>*{flex:1}.players{display:grid;gap:7px}.player{display:flex;justify-content:space-between;align-items:center;padding:9px 12px;background:#fffdf4;border:1px solid #ead5aa;border-radius:12px}.tag{font-size:12px;color:#6d4b19;background:#ffebae;border-radius:30px;padding:4px 9px}.hidden{display:none!important}.turn{font-size:14px;color:#6d4b19;font-weight:800}.dicebox{text-align:center;background:#24365f;border:2px solid #e3b45a;color:#fff4d9;border-radius:18px;padding:16px}.dice{font-size:74px;line-height:1.15;filter:drop-shadow(0 4px 0 #1116)}.dicebox p{margin:4px 0 13px;font-weight:800}.drawcard{background:linear-gradient(145deg,#fff9e8,#f2dfb7);border:2px solid #d3a34c;border-radius:18px;padding:17px;margin:13px 0 0;box-shadow:0 4px 0 #96613a}.drawcard h3{color:#a72f32;font-size:23px;margin:0 0 8px}.drawcard p{line-height:1.7;margin:0}.keep{display:inline-block;margin-left:6px;padding:3px 8px;border-radius:20px;background:#dcefd8;color:#286342;font-size:12px;font-weight:800}.small{font-size:12px;color:#6c685f}.history{display:grid;gap:7px}.historyitem{background:#fffdf5;border-radius:10px;padding:8px 10px;font-size:13px}.footer{text-align:center;color:#e6e6f1;font-size:11px;padding:8px}
+@media(max-width:520px){.wrap{padding:11px 11px 32px}.panel{padding:16px;border-radius:18px}.hero{min-height:164px}.hero h1{max-width:73%}.hero p{max-width:72%;font-size:13px}.hero img{width:125px;height:125px;right:0;bottom:-8px}.inputrow{flex-direction:column}.inputrow .btn{width:100%}}
+</style>
+</head>
+<body><main class="wrap">
+<header class="brand"><img src="assets/tooth-mascot.png" alt=""><span>牙齒怪的命運禮物局</span></header>
+<section class="panel hero"><h1>骰子一擲，命運開局！</h1><p>輪到你就擲骰子，點數就是抽紙條的次數。抽到什麼，大家現場照紙條內容執行。</p><img src="assets/devil-mascot.png" alt=""></section>
+<section id="setup" class="panel"><h2 class="title">🎄 加入參加者</h2><p class="help">把這個網頁加入 iPhone 主畫面，就能由這支手機主持遊戲，大家輪流操作同一支手機。首次開啟並載入完成後，可離線遊玩，進度會保存在這支手機。</p><div class="inputrow"><input id="playerName" maxlength="12" placeholder="輸入玩家暱稱"><button class="btn green" id="addPlayer">加入名單</button></div><div id="setupPlayers" class="players" style="margin:12px 0"></div><div class="row"><button class="btn primary" id="start" disabled>開始遊戲</button><button class="btn soft" id="clearPlayers">清空名單</button></div></section>
+<section id="game" class="hidden">
+ <section class="panel"><div class="row" style="align-items:center"><h2 class="title" style="margin:0;flex:1">🎁 玩家順序</h2><button class="btn soft" id="restart">重新開始</button></div><div id="players" class="players" style="margin-top:12px"></div></section>
+ <section class="panel"><div id="turn" class="turn">輪到：</div><div class="dicebox" style="margin-top:10px"><div id="dice" class="dice">🎲</div><p id="diceText">先擲骰子，點數就是抽取次數</p><button class="btn gold" id="roll">擲骰子</button></div><div id="drawArea" class="hidden" style="text-align:center;margin-top:14px"><p id="remaining" class="turn"></p><button class="btn primary" id="draw">抽命運紙條</button><div id="currentCard"></div><button class="btn green hidden" id="nextDraw" style="margin-top:12px">完成這張，繼續抽</button><button class="btn soft hidden" id="finish" style="margin-top:12px">本回合完成，換下一位</button></div></section>
+ <section class="panel"><h2 class="title">📜 我的抽取紀錄</h2><div id="history" class="history"><span class="small">每位玩家只會看到自己的紙條紀錄。</span></div></section>
+</section><div id="ending" class="panel hidden" style="text-align:center"><h2 class="title">🎉 大家都完成任務了！</h2><p class="help">命運紙條已全部抽完，接下來請現場完成最後的交換禮物。</p><button class="btn primary" id="newGame">開新一局</button></div>
+<footer class="footer">牙齒怪的冬日命運遊戲 ✦ 紙條效果由玩家現場執行</footer></main>
+<script>
+const slips=[
+ {name:'天使眷顧',desc:'指定一人，與他交換禮物一次。',w:2},
+ {name:'免死金牌',desc:'獲得一次免於被搶走禮物的機會。',keep:true,w:1},
+ {name:'幸運回朔',desc:'重新抽一次命運紙條。',w:2},
+ {name:'禮物保衛戰',desc:'保護自己的禮物直到下兩輪。',w:2},
+ {name:'上帝視角',desc:'可以偷看一份尚未拆開的禮物。',keep:true,w:1},
+ {name:'天降好運',desc:'指定一個人幫你再擲一顆骰子。',w:2},
+ {name:'地獄調包',desc:'指定兩位其他玩家，強制交換禮物。',w:2},
+ {name:'命運強盜',desc:'搶奪指定一人手中的可保留紙條。沒有對象可搶時，本紙條保留。',keep:true,w:1},
+ {name:'惡魔附身',desc:'接下來兩位玩家抽紙條時，不能對你進行任何交換。',w:2},
+ {name:'禮物流放',desc:'把自己的禮物交給坐在自己右手邊的人。',w:5},
+ {name:'地獄審判',desc:'指定一個人立即擲一次骰子。',w:2},
+ {name:'全場大風吹',desc:'所有人把禮物往左手邊傳三位。',w:5},
+ {name:'指定命運',desc:'指定一人抽取一張命運紙條。',w:2},
+ {name:'命運殺手',desc:'指定一人，選擇他一張可保留紙條丟棄。',keep:true,w:1},
+ {name:'命運翻轉',desc:'再抽一張命運紙條。',w:2},
+ {name:'命運轉移',desc:'將自己手中或正在執行的紙條任務轉給一位玩家。',keep:true,w:1}
+];
+const $=id=>document.getElementById(id),STORE='fate-gift-game-v1';
+let names=[],turn=0,remaining=0,rolled=0,waiting=false,records={},stage='setup',currentCard=null;const faces=['⚀','⚁','⚂','⚃','⚄','⚅'];
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function save(){try{localStorage.setItem(STORE,JSON.stringify({names,turn,remaining,rolled,waiting,records,stage,currentCard}))}catch(e){}}
+function restore(){try{const s=JSON.parse(localStorage.getItem(STORE)||'null');if(!s||!Array.isArray(s.names))return;names=s.names;records=s.records||{};names.forEach(n=>records[n]??=[]);turn=Math.min(s.turn||0,Math.max(0,names.length-1));remaining=s.remaining||0;rolled=s.rolled||0;waiting=!!s.waiting;stage=s.stage||'setup';currentCard=s.currentCard||null}catch(e){}}
+function addName(){const n=$('playerName').value.trim();if(!n)return;if(names.some(x=>x.toLowerCase()===n.toLowerCase())){alert('這個暱稱已在名單中。');return}names.push(n);records[n]=[];$('playerName').value='';renderSetup();save()}
+function renderSetup(){$('setupPlayers').innerHTML=names.map((n,i)=>`<div class="player"><span>${i+1}. ${esc(n)}</span><button class="btn soft" data-remove="${i}" style="min-height:32px;padding:4px 10px">移除</button></div>`).join('');document.querySelectorAll('[data-remove]').forEach(b=>b.onclick=()=>{names.splice(+b.dataset.remove,1);renderSetup();save()});$('start').disabled=names.length<2}
+function renderPlayers(){$('players').innerHTML=names.map((n,i)=>`<div class="player"><span>${i===turn?'✨ ':''}${esc(n)}</span><span class="tag">${i===turn?'目前回合':records[n].length+' 張紙條'}</span></div>`).join('')}
+function weightedDraw(){let total=slips.reduce((s,c)=>s+c.w,0),r=Math.random()*total;for(const c of slips){r-=c.w;if(r<0)return c}return slips[slips.length-1]}
+function cardMarkup(c){return c?`<article class="drawcard"><h3>${esc(c.name)}${c.keep?'<span class="keep">可保留</span>':''}</h3><p>${esc(c.desc)}</p><p class="small" style="margin-top:8px">請現場依紙條內容完成任務${c.keep?'；可保留卡請自行記錄並保管。':''}</p></article>`:''}
+function begin(){if(names.length<2)return;turn=0;stage='game';$('setup').classList.add('hidden');$('ending').classList.add('hidden');$('game').classList.remove('hidden');renderTurn();save()}
+function renderTurn(){rolled=0;remaining=0;waiting=false;currentCard=null;$('turn').textContent=`輪到：${names[turn]}`;$('dice').textContent='🎲';$('diceText').textContent='先擲骰子，點數就是抽取次數';$('roll').classList.remove('hidden');$('drawArea').classList.add('hidden');$('currentCard').innerHTML='';$('nextDraw').classList.add('hidden');$('finish').classList.add('hidden');renderPlayers();renderHistory()}
+function renderHistory(){$('history').innerHTML=records[names[turn]].length?records[names[turn]].map((c,i)=>`<div class="historyitem">${i+1}. ${esc(c.name)}${c.keep?'　(可保留)':''}</div>`).join(''):'<span class="small">這位玩家目前還沒有抽取紀錄。</span>'}
+function restoreGame(){renderSetup();if(stage==='setup'||!names.length)return;if(stage==='ending'){$('setup').classList.add('hidden');$('game').classList.add('hidden');$('ending').classList.remove('hidden');return}stage='game';$('setup').classList.add('hidden');$('ending').classList.add('hidden');$('game').classList.remove('hidden');$('turn').textContent=`輪到：${names[turn]}`;renderPlayers();renderHistory();if(!rolled){$('roll').classList.remove('hidden');$('drawArea').classList.add('hidden');return}$('dice').textContent=faces[rolled-1];$('diceText').textContent=`擲出 ${rolled} 點 · 本回合要抽 ${rolled} 張`;$('roll').classList.add('hidden');$('drawArea').classList.remove('hidden');updateRemaining();if(currentCard){$('currentCard').innerHTML=cardMarkup(currentCard);$('draw').classList.add('hidden');if(waiting&&remaining>0)$('nextDraw').classList.remove('hidden');else if(remaining===0)$('finish').classList.remove('hidden')}else{$('currentCard').innerHTML='';$('draw').classList.toggle('hidden',remaining<=0);if(remaining===0)$('finish').classList.remove('hidden')}}
+function roll(){rolled=1+Math.floor(Math.random()*6);remaining=rolled;$('dice').textContent=faces[rolled-1];$('diceText').textContent=`擲出 ${rolled} 點 · 本回合要抽 ${rolled} 張`; $('roll').classList.add('hidden');$('drawArea').classList.remove('hidden');$('draw').classList.remove('hidden');updateRemaining();save()}
+function updateRemaining(){$('remaining').textContent=`還要抽 ${remaining} 張命運紙條`;}
+function draw(){if(waiting||remaining<=0)return;waiting=true;currentCard=weightedDraw();records[names[turn]].push(currentCard);remaining--;$('draw').classList.add('hidden');$('currentCard').innerHTML=cardMarkup(currentCard);$('nextDraw').classList.remove('hidden');if(remaining===0)$('nextDraw').classList.add('hidden'),$('finish').classList.remove('hidden');updateRemaining();renderPlayers();renderHistory();save()}
+function acknowledge(){waiting=false;currentCard=null;$('currentCard').innerHTML='';$('nextDraw').classList.add('hidden');if(remaining>0){$('draw').classList.remove('hidden');updateRemaining()}else $('finish').classList.remove('hidden');save()}
+function finish(){if(remaining>0)return;turn++;if(turn>=names.length){stage='ending';$('game').classList.add('hidden');$('ending').classList.remove('hidden');save();return}renderTurn();save()}
+$('addPlayer').onclick=addName;$('playerName').addEventListener('keydown',e=>{if(e.key==='Enter')addName()});$('clearPlayers').onclick=()=>{names=[];records={};stage='setup';turn=0;localStorage.removeItem(STORE);renderSetup()};$('start').onclick=begin;$('roll').onclick=roll;$('draw').onclick=draw;$('nextDraw').onclick=acknowledge;$('finish').onclick=finish;$('restart').onclick=()=>{if(confirm('要重新開始這一局嗎？目前抽取紀錄會清除。')){records=Object.fromEntries(names.map(n=>[n,[]]));turn=0;stage='game';renderTurn();save()}};$('newGame').onclick=()=>{records=Object.fromEntries(names.map(n=>[n,[]]));turn=0;stage='game';$('ending').classList.add('hidden');$('game').classList.remove('hidden');renderTurn();save()};
+restore();restoreGame();if('serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js').catch(()=>{});
+</script></body></html>

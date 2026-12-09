@@ -1,4 +1,4 @@
-const CACHE='fate-gift-local-v7';
+const CACHE='fate-gift-local-v8';
 const BASE=new URL('./',self.location.href);
 const HOME=new URL('index.html',BASE).pathname;
 const FILES=['','index.html','manifest.webmanifest','assets/tooth-mascot.png','assets/devil-mascot.png'].map(file=>new URL(file,BASE).pathname);
